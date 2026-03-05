@@ -1,0 +1,14 @@
+# Source code
+src/
+tsup.config.ts
+tsconfig.json
+
+# Dev/build artifacts
+node_modules/
+.next/
+.DS_Store
+*.tsbuildinfo
+
+# Git
+.git/
+.gitignore
